@@ -1,0 +1,24 @@
+Trabajo en grupo/ 
+Unidad 1/ 
+Unidad 2/ 
+Unidad 3/ 
+Unidad 4/ 
+Unidad 5/ 
+Unidad 6/ 
+*.rar 
+*.zip
+
+#Archivos de EXAMEN 
+EXAMEN/.vscode/ 
+EXAMEN/data/ 
+EXAMEN/venv/ 
+EXAMEN/*.png 
+EXAMEN/*.zip 
+EXAMEN/*.rar
+EXAMEN/*.pdf
+EXAMEN/Informes/
+
+# Archivos de Catedra
+Catedra/Titulados-Ed-Superior-2023
+Catedra/*.csv
+Catedra/*.zip
